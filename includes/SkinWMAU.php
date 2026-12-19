@@ -4,7 +4,9 @@ use MediaWiki\Html\Html;
 use MediaWiki\Linker\Linker;
 use MediaWiki\MediaWikiServices;
 use MediaWiki\ResourceLoader\SkinModule;
+use MediaWiki\SpecialPage\SpecialPage;
 use MediaWiki\Title\Title;
+use Wikimedia\ObjectCache\WANObjectCache;
 
 /**
  * @ingroup Skins
